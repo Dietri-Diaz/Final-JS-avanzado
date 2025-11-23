@@ -1,0 +1,315 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Cien años de soledad",
+      "author": "Gabriel García Márquez",
+      "isbn": "9788437604947",
+      "year": 1967,
+      "genre": "Realismo mágico",
+      "available": true,
+      "copies": 3,
+      "description": "Una obra maestra de la literatura latinoamericana"
+    },
+    {
+      "id": "2",
+      "title": "1984",
+      "author": "George Orwell",
+      "isbn": "9780451524935",
+      "year": 1949,
+      "genre": "Ciencia ficción",
+      "available": true,
+      "copies": 2,
+      "description": "Novela distópica sobre el totalitarismo"
+    },
+    {
+      "id": "3",
+      "title": "El Quijote",
+      "author": "Miguel de Cervantes",
+      "isbn": "9788424113496",
+      "year": 1605,
+      "genre": "Clásico",
+      "available": false,
+      "copies": 2,
+      "description": "La obra cumbre de la literatura española"
+    },
+    {
+      "id": "4",
+      "title": "Harry Potter y la piedra filosofal",
+      "author": "J.K. Rowling",
+      "isbn": "9788478884451",
+      "year": 1997,
+      "genre": "Fantasía",
+      "available": true,
+      "copies": 5,
+      "description": "El inicio de la saga del joven mago"
+    },
+    {
+      "id": "5",
+      "title": "El código Da Vinci",
+      "author": "Dan Brown",
+      "isbn": "9780307474278",
+      "year": 2003,
+      "genre": "Suspenso",
+      "available": true,
+      "copies": 3,
+      "description": "Un thriller de misterio y conspiración"
+    },
+    {
+      "id": "6",
+      "title": "Orgullo y prejuicio",
+      "author": "Jane Austen",
+      "isbn": "9788491050543",
+      "year": 1813,
+      "genre": "Romance",
+      "available": true,
+      "copies": 2,
+      "description": "Clásico de la literatura romántica"
+    }
+  ],
+  "users": [
+    {
+      "id": "4",
+      "name": "Ana Rodríguez",
+      "email": "ana@email.com",
+      "phone": "+51987654321",
+      "address": "Calle Principal 123",
+      "membershipId": "LEC001",
+      "membershipType": "student",
+      "membershipExpiry": "2024-12-31",
+      "status": "active",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "5",
+      "name": "Juan Pérez",
+      "email": "juan@email.com",
+      "phone": "+51987654322",
+      "address": "Avenida Central 456",
+      "membershipId": "LEC002",
+      "membershipType": "teacher",
+      "membershipExpiry": "2024-12-31",
+      "status": "active",
+      "createdAt": "2024-01-02"
+    },
+    {
+      "id": "6",
+      "name": "María González",
+      "email": "maria@email.com",
+      "phone": "+51987654323",
+      "address": "Jr. Los Olivos 789",
+      "membershipId": "LEC003",
+      "membershipType": "external",
+      "membershipExpiry": "2024-12-31",
+      "status": "active",
+      "createdAt": "2024-02-15"
+    },
+    {
+      "id": "7",
+      "name": "Carlos López",
+      "email": "carlos@email.com",
+      "phone": "+51987654324",
+      "address": "Av. Universitaria 321",
+      "membershipId": "LEC004",
+      "membershipType": "student",
+      "membershipExpiry": "2024-12-31",
+      "status": "active",
+      "createdAt": "2024-03-10"
+    }
+  ],
+  "loans": [
+    {
+      "id": "1",
+      "bookId": "3",
+      "bookTitle": "El Quijote",
+      "userId": "4",
+      "userName": "Ana Rodríguez",
+      "librarianId": "2",
+      "librarianName": "María González",
+      "loanDate": "2024-10-15",
+      "dueDate": "2024-10-29",
+      "status": "returned",
+      "renewals": 0,
+      "fineAmount": 0,
+      "returnDate": "2024-10-28"
+    },
+    {
+      "id": "2",
+      "bookId": "1",
+      "bookTitle": "Cien años de soledad",
+      "userId": "5",
+      "userName": "Juan Pérez",
+      "librarianId": "2",
+      "librarianName": "María González",
+      "loanDate": "2024-11-01",
+      "dueDate": "2024-11-15",
+      "status": "active",
+      "renewals": 0,
+      "fineAmount": 0
+    },
+    {
+      "id": "3",
+      "bookId": "2",
+      "bookTitle": "1984",
+      "userId": "6",
+      "userName": "María González",
+      "librarianId": "2",
+      "librarianName": "María González",
+      "loanDate": "2024-11-10",
+      "dueDate": "2024-11-24",
+      "status": "active",
+      "renewals": 1,
+      "fineAmount": 0
+    },
+    {
+      "id": "4",
+      "bookId": "3",
+      "bookTitle": "El Quijote",
+      "userId": "7",
+      "userName": "Carlos López",
+      "librarianId": "2",
+      "librarianName": "María González",
+      "loanDate": "2024-09-20",
+      "dueDate": "2024-10-04",
+      "status": "returned",
+      "renewals": 0,
+      "fineAmount": 0,
+      "returnDate": "2024-10-03"
+    },
+    {
+      "id": "5",
+      "bookId": "4",
+      "bookTitle": "Harry Potter y la piedra filosofal",
+      "userId": "4",
+      "userName": "Ana Rodríguez",
+      "librarianId": "2",
+      "librarianName": "María González",
+      "loanDate": "2024-11-05",
+      "dueDate": "2024-11-10",
+      "status": "active",
+      "renewals": 0,
+      "fineAmount": 450
+    },
+    {
+      "id": "6",
+      "bookId": "5",
+      "bookTitle": "El código Da Vinci",
+      "userId": "5",
+      "userName": "Juan Pérez",
+      "librarianId": "2",
+      "librarianName": "María González",
+      "loanDate": "2024-08-15",
+      "dueDate": "2024-08-29",
+      "status": "returned",
+      "renewals": 0,
+      "fineAmount": 0,
+      "returnDate": "2024-08-27"
+    },
+    {
+      "id": "7",
+      "bookId": "1",
+      "bookTitle": "Cien años de soledad",
+      "userId": "6",
+      "userName": "María González",
+      "librarianId": "2",
+      "librarianName": "María González",
+      "loanDate": "2024-07-10",
+      "dueDate": "2024-07-24",
+      "status": "returned",
+      "renewals": 0,
+      "fineAmount": 0,
+      "returnDate": "2024-07-22"
+    },
+    {
+      "id": "8",
+      "bookId": "3",
+      "bookTitle": "El Quijote",
+      "userId": "7",
+      "userName": "Carlos López",
+      "librarianId": "2",
+      "librarianName": "María González",
+      "loanDate": "2024-06-05",
+      "dueDate": "2024-06-19",
+      "status": "returned",
+      "renewals": 1,
+      "fineAmount": 0,
+      "returnDate": "2024-06-18"
+    }
+  ],
+  "systemUsers": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123456",
+      "email": "admin@biblioteca.com",
+      "role": "admin",
+      "name": "Administrador Principal",
+      "phone": "+51999999991",
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "lastLogin": "2024-11-22T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "username": "maria",
+      "password": "123456",
+      "email": "maria@biblioteca.com",
+      "role": "librarian",
+      "name": "María González",
+      "phone": "+51999999992",
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "lastLogin": "2024-11-20T14:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "username": "carlos",
+      "password": "123456",
+      "email": "carlos@biblioteca.com",
+      "role": "librarian",
+      "name": "Carlos López",
+      "phone": "+51999999993",
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "lastLogin": "2024-11-21T09:15:00.000Z"
+    },
+    {
+      "id": "4",
+      "username": "lector",
+      "password": "123456",
+      "email": "lector@email.com",
+      "role": "reader",
+      "name": "Ana Rodríguez",
+      "phone": "+51999999994",
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "lastLogin": "2024-11-22T08:45:00.000Z"
+    },
+    {
+      "id": "1763861855646",
+      "username": "Luis",
+      "email": "farito8817@gmail.com",
+      "name": "Luis Lopez Lapa",
+      "phone": "986969024",
+      "role": "admin",
+      "status": "active",
+      "password": "72141622",
+      "createdAt": "2025-11-23T01:37:35.646Z"
+    }
+  ],
+  "customRoles": [
+    {
+      "id": "1",
+      "name": "asistente",
+      "displayName": "Asistente",
+      "description": "Puede ver libros y ayudar en el mostrador",
+      "permissions": [
+        "view_dashboard",
+        "view_books",
+        "view_loans"
+      ],
+      "isCustom": true,
+      "createdAt": "2024-11-22T10:00:00.000Z"
+    }
+  ]
+}
